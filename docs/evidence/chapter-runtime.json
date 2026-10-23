@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "chapter": 13,
+  "checks": [
+    "six supported tasks traverse two actual scoped specialists and native MCP",
+    "ambiguity/task mismatch do not dispatch; actual wrong-specialist server denies scope"
+  ],
+  "artifacts": {},
+  "recorded_at": "2026-10-22T13:14:34.940756+00:00",
+  "qualification": "Actual deterministic author-machine runtime; not production, independent learner, live Azure or unrestricted semantic qualification"
+}

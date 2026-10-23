@@ -1,0 +1,104 @@
+{
+  "number": 13,
+  "slug": "routing-patterns",
+  "title": "Choose the Right Specialist",
+  "goal": "Route retained tasks to scoped reference specialists; clarify ambiguity before dispatch.",
+  "port": 8292,
+  "knowledge": {
+    "about": "Chapter 13: Choose the Right Specialist. Route retained tasks to scoped reference specialists; clarify ambiguity before dispatch. Original partial v1.1 draft corpus; no real-device writes, independently approved content or production identity claim.",
+    "concept": "Route retained tasks to scoped reference specialists; clarify ambiguity before dispatch. Try one valid request and retain the denied/adverse comparison.",
+    "architecture": "React -> router API -> network OR services specialist container -> native MCP -> PostgreSQL -> exact retained fact/source validation. Unsupported tasks do not dispatch.",
+    "patterns": "Deterministic retained-task routing with keyword-only clarification hints. Independent specialist allowlists make routing distinct from authority. No claim of autonomous reasoning.",
+    "formulas": "specialist_calls <= max_calls <= 1; a topic match is not semantic answer approval.",
+    "glossary": "Router: chooses a destination. Specialist: bounded reference service. Scope: server allowlist. Clarification: no answer or tool dispatch until the task is supported.",
+    "models": "The new labs use deterministic routing, source/arithmetic checks and candidate plans. Azure remains opt-in for the shared comparison proposer, not authorization. No live-Azure, learner-success or model-reflection claim is implied.",
+    "code": "chapter_features.py registers the chapter API. routing.py and separate specialist modules implement Chapter 13. pack_workflow.py/workflow_worker.py separate durable orchestration and I/O in Chapter 14. planning.py/planner_agent.py run Chapter 15's actual graph. lab_contracts.py shares source and arithmetic oracles.",
+    "tools": "Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, native MCP, React, TypeScript, Vite, Docker Compose, pytest and Playwright. Temporal actually runs Chapter 14 with its UI and worker; LangGraph actually runs Chapter 15. Installed dependencies are not claimed as execution by other chapters. No embeddings/vector service."
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Does a topic match prove task support?",
+      "options": [
+        "No, validate the supported task separately",
+        "Yes",
+        "Only for IPv4",
+        "Only in JSON"
+      ],
+      "correct": 0,
+      "explanation": "No, validate the supported task separately."
+    },
+    {
+      "id": "q2",
+      "question": "What happens to an ambiguous topic?",
+      "options": [
+        "Call every specialist",
+        "Clarify without dispatch",
+        "Guess a fact",
+        "Expand scope"
+      ],
+      "correct": 1,
+      "explanation": "Clarify without dispatch."
+    },
+    {
+      "id": "q3",
+      "question": "Who enforces specialist scope?",
+      "options": [
+        "Only the router label",
+        "The source paragraph",
+        "The specialist service itself",
+        "The browser color"
+      ],
+      "correct": 2,
+      "explanation": "The specialist service itself."
+    },
+    {
+      "id": "q4",
+      "question": "What should an unsupported topic produce?",
+      "options": [
+        "A fabricated answer",
+        "A hidden provider fallback",
+        "A new certificate",
+        "Explicit abstention"
+      ],
+      "correct": 3,
+      "explanation": "Explicit abstention."
+    },
+    {
+      "id": "q5",
+      "question": "How many specialist calls may this request admit?",
+      "options": [
+        "Six by default",
+        "At most one",
+        "Unlimited calls",
+        "None can be counted"
+      ],
+      "correct": 1,
+      "explanation": "At most one."
+    },
+    {
+      "id": "q6",
+      "question": "Does an exact irrelevant quote answer the task?",
+      "options": [
+        "Yes",
+        "Only with a hash",
+        "No",
+        "Only from MCP"
+      ],
+      "correct": 2,
+      "explanation": "No."
+    },
+    {
+      "id": "q7",
+      "question": "Does this local router establish production IAM?",
+      "options": [
+        "No",
+        "Yes",
+        "Only with two containers",
+        "Only after refresh"
+      ],
+      "correct": 0,
+      "explanation": "No."
+    }
+  ]
+}
